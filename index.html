@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Hut Maroc - Téléchargement</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      background-color: #ffffff;
+      color: #c8102e;
+    }
+    img {
+      width: 120px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-weight: 600;
+    }
+    a {
+      color: #c8102e;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+  <script>
+    // Détection de l'appareil et redirection automatique
+    if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+      window.location.href = "https://apps.apple.com/fr/app/pizza-hut-maroc/id6747711707";
+    } else if (/Android/i.test(navigator.userAgent)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.pizzahut.morocco";
+    } else {
+      window.location.href = "https://pizzahut.ma";
+    }
+  </script>
+</head>
+<body>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Pizza_Hut_logo.svg/512px-Pizza_Hut_logo.svg.png" alt="Pizza Hut Maroc Logo">
+  <h2>Redirection en cours...</h2>
+  <p>Si rien ne se passe, choisissez votre plateforme :</p>
+  <p>
+    🍏 <a href="https://apps.apple.com/fr/app/pizza-hut-maroc/id6747711707">Télécharger sur l’App Store</a><br>
+    🤖 <a href="https://play.google.com/store/apps/details?id=com.pizzahut.morocco">Télécharger sur Google Play</a><br>
+    💻 <a href="https://pizzahut.ma">Visiter le site web</a>
+  </p>
+</body>
+</html>
